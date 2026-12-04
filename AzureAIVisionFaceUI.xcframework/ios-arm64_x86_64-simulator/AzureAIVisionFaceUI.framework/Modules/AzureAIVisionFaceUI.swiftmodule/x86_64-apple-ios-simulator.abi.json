@@ -4008,121 +4008,135 @@
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "BooleanLiteral",
-      "offset": 2541,
+      "offset": 2561,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "BooleanLiteral",
-      "offset": 2685,
+      "offset": 2705,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "BooleanLiteral",
-      "offset": 2777,
+      "offset": 2797,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "BooleanLiteral",
-      "offset": 2856,
+      "offset": 2876,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "StringLiteral",
-      "offset": 2951,
+      "offset": 2971,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "BooleanLiteral",
-      "offset": 3071,
+      "offset": 3091,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "BooleanLiteral",
-      "offset": 3100,
+      "offset": 3120,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "BooleanLiteral",
-      "offset": 3126,
+      "offset": 3146,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "FloatLiteral",
-      "offset": 3192,
+      "offset": 3212,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "FloatLiteral",
-      "offset": 3228,
+      "offset": 3248,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "BooleanLiteral",
-      "offset": 3378,
+      "offset": 3398,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "BooleanLiteral",
-      "offset": 3416,
+      "offset": 3436,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "StringLiteral",
-      "offset": 4231,
+      "offset": 4251,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "Dictionary",
-      "offset": 4522,
+      "offset": 4542,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4996,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "FloatLiteral",
-      "offset": 5496,
+      "offset": 6028,
       "length": 3,
       "value": "3.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "FloatLiteral",
-      "offset": 5541,
+      "offset": 6073,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
       "kind": "FloatLiteral",
-      "offset": 5589,
+      "offset": 6121,
       "length": 3,
       "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/ViewModels\/AppState.swift",
+      "kind": "BooleanLiteral",
+      "offset": 19422,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/1\/s\/source\/bindings\/objective-c_vision\/faceanalyzer\/ui\/Views\/CameraPreviewView.swift",
